@@ -92,7 +92,7 @@ function upd(){
   $("tipAmt").textContent="$"+v.toFixed(2);
   const m=Math.round(v*MIN_PER_USD),h=Math.floor(m/60),mm=m%60;
   $("adds").textContent=v?`יוסיף ${h?h+" שעות ו־":""}${mm} דקות לטיימר 🔥`:"";
-  $("tip").href=`https://www.paypal.com/paypalme/YardenRGS/${v||""}USD`;
+  $("tip").href=`https://www.paypal.com/paypalme/LiorOffenbach/${v||""}USD`;
 }
 document.querySelectorAll(".pill").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".pill").forEach(x=>x.classList.remove("on"));b.classList.add("on");
